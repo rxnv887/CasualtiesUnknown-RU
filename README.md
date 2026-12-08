@@ -1,3 +1,19 @@
+# Casualties: Unknown — Russian Localization (EN → RU)
+
+> **[Русская версия ниже](#casualties-unknown---русский-перевод)**
+
+## English Overview
+
+Independent community Russian localization for the indie game **Casualties: Unknown** (both full build `RU.json` and demo `RU_demo.json`).
+
+- **Latest release:** `v1.0.6` (game `1.0.2` / Demo `v7.0.1`) — [Download from Releases](../../releases/latest)
+- **Scope:** Full JSON localization coverage — UI, settings, tutorial, all items and buildings, moodles, health panel, dialogue for all 3 characters and traders, notes, PDA entries, endings, and pause-screen quotes.
+- **Workflow (MTPE + LQA):** AI-assisted draft followed by full line-by-line manual post-editing for natural Russian phrasing, a single unified glossary across all game sections, deliberate register split (formal *«Вы»* for system UI vs. informal *«ты»* for in-world text), in-game LQA (fixed-width buttons, font rendering, death screen), and UX readability tweaks (color-highlighted dosages).
+- **Traction (first 26 days after Nov 12, 2026 launch):** **3,090 total downloads** (`RU.json`: 2,752; `RU_demo.json`: 338; latest `v1.0.6`: 984), **1,064+ unique referrals from Steam** in 14 days, **0 open issues**.
+- **Companion QA tool:** [loc-json-qa](https://github.com/rxnv887/loc-json-qa) — Python CLI tool for JSON localization QA and patch diffing, built from the workflow of maintaining this localization.
+
+---
+
 # Casualties: Unknown - русский перевод
 
 **Версия перевода:** 1.0.6
@@ -5,7 +21,7 @@
 
 Полный неофициальный перевод Casualties: Unknown и демо-версии на русский язык.
 
-**Сайт перевода (CU.ARC):** [ddsadas316-create.github.io/CasualtiesUnknown-RU](https://ddsadas316-create.github.io/CasualtiesUnknown-RU/) - мёртвые и нереализованные идеи, опросник и ответы на потенциальные вопросы.
+**Сайт перевода (CU.ARC):** [rxnv887.github.io/CasualtiesUnknown-RU](https://rxnv887.github.io/CasualtiesUnknown-RU/) - мёртвые и нереализованные идеи, опросник и ответы на потенциальные вопросы.
 
 ## Что переведено
 
@@ -20,10 +36,10 @@
 
 ## Чем этот перевод отличается
 
-- **Независимый.** Автор не состоит в сообществе игры, но играет в неё ещё с версии на itch.io, до выхода в Steam. Перевод сделан с нуля, без опоры на чужие переводы.
+- **Независимый.** Автор не состоит в сообществе игры, но играет в неё ещё с версии на itch.io, до выхода в Steam. Перевод сделан без опоры на чужие переводы.
 - **Один глоссарий на всю игру.** Предмет называется одинаково и в описании, и в крафте, и в записке.
 - **Проверено в игре.** Длина подписей, экран смерти, шрифты, кнопки фиксированной ширины.
-- **Как сделано:** 63% самостоятельно и 37% с использованием Claude Opus 5.5.
+- **Как сделано:** первичный черновик с помощью ИИ + полная ручная построчная постредактура и вычитка под живой русский язык (MTPE + LQA).
 - **Изменён UX.** Некоторые вещи в тексте выделены цветом - например, дозировка в описаниях предметов, которая в оригинале никак не выделена.
 
 ## «Вы» и «ты»
@@ -58,7 +74,7 @@
 
 ## Нашли ошибку?
 
-Пишите в [Issues](https://github.com/ddsadas316-create/CasualtiesUnknown-RU/issues) или в комментарии к [руководству в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3838327960).
+Пишите в [Issues](https://github.com/rxnv887/CasualtiesUnknown-RU/issues) или в комментарии к [руководству в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3838327960).
 
 Укажите, где именно увидели ошибку (предмет, реплика, экран), что там написано сейчас и как, по-вашему, правильно.
 
