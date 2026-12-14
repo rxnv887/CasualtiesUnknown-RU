@@ -6,7 +6,7 @@
 
 Independent community Russian localization for the indie game **Casualties: Unknown** (both full build `RU.json` and demo `RU_demo.json`).
 
-- **Latest release:** `v1.0.6` (game `1.0.2` / Demo `v7.0.1`) — [Download from Releases](../../releases/latest)
+- **Latest release:** `v1.0.7` (game `1.1.0` / Demo `v7.0.1`) — [Download from Releases](../../releases/latest)
 - **Scope:** Full JSON localization coverage — UI, settings, tutorial, all items and buildings, moodles, health panel, dialogue for all 3 characters and traders, notes, PDA entries, endings, and pause-screen quotes.
 - **Workflow (MTPE + LQA):** AI-assisted draft followed by full line-by-line manual post-editing for natural Russian phrasing, a single unified glossary across all game sections, deliberate register split (formal *«Вы»* for system UI vs. informal *«ты»* for in-world text), in-game LQA (fixed-width buttons, font rendering, death screen), and UX readability tweaks (color-highlighted dosages).
 - **Traction (first 26 days after Nov 12, 2026 launch):** **3,090 total downloads** (`RU.json`: 2,752; `RU_demo.json`: 338; latest `v1.0.6`: 984), **1,064+ unique referrals from Steam** in 14 days, **0 open issues**.
@@ -16,8 +16,8 @@ Independent community Russian localization for the indie game **Casualties: Unkn
 
 # Casualties: Unknown - русский перевод
 
-**Версия перевода:** 1.0.6
-**Версия игры:** 1.0.2/Demo v7.0.1
+**Версия перевода:** 1.0.7
+**Версия игры:** 1.1.0/Demo v7.0.1
 
 Полный неофициальный перевод Casualties: Unknown и демо-версии на русский язык.
 
